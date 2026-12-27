@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="90" viewBox="0 0 428 90">
+  <title>Скачать для Windows x64 · ZIP · 70,8 МБ</title>
+  <rect x="1" y="6" width="426" height="83" rx="19" fill="#153bba"/>
+  <rect x="1" y="1" width="426" height="82" rx="19" fill="#245dff" stroke="#528aff" stroke-width="1.5"/>
+  <rect x="15" y="14" width="56" height="56" rx="13" fill="#153ec8"/>
+  <g transform="translate(25 24) scale(3)" shape-rendering="crispEdges">
+    <path d="M5 0h2v6h2V4h2v2H9v2H7v2H5V8H3V6H1V4h2v2h2z" fill="#fff"/>
+    <path d="M0 9h2v2h8V9h2v4H0z" fill="#7cfada"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="88" y="39" fill="white" font-size="25" font-weight="700" letter-spacing="-.5">Скачать для Windows</text>
+    <text x="89" y="62" fill="#e1efff" font-size="16">10 / 11 · x64 · ZIP · 70,8 МБ</text>
+  </g>
+  <g shape-rendering="crispEdges">
+    <path fill="#ffe572" d="M383 22h4v8h4v4h8v4h-8v4h-4v8h-4v-8h-4v-4h-8v-4h8v-4h4z"/>
+    <path fill="#fff" d="M383 32h4v8h-4zM381 34h8v4h-8zM368 52h3v4h4v3h-4v4h-3v-4h-4v-3h4z"/>
+  </g>
+</svg>
