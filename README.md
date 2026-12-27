@@ -1,21 +1,22 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <img width="100%" src="./assets/day.svg" alt="Читаю чат · KDRSH Games">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stream-night.svg">
+  <img width="100%" src="./assets/stream-day.svg" alt="Читаю чат · Ishak Games">
 </picture>
 
 **Читаю чат** показывает в OBS сообщение из Twitch, которое ты читаешь вслух. Зрители видят, кому ты отвечаешь, даже если реплика уже уехала вверх по ленте. Русская речь распознаётся прямо на компьютере.
 
 <p align="center">
-  <a href="https://github.com/Koffelov/chat-reader/releases/download/v0.1.0-beta.1/ChatReader-0.1.0-beta.1-win-x64.zip"><img src="./assets/download.svg" width="390" alt="Скачать для Windows 10 и 11 x64 · ZIP · 70,8 МБ"></a>
+  <a href="https://github.com/Koffelov/chat-reader/releases/download/v0.1.0-beta.2/ChatReader-0.1.0-beta.2-win-x64.zip"><img src="./assets/download.svg" width="350" align="middle" alt="Скачать для Windows 10 и 11 x64 · ZIP · 70,8 МБ"></a>&ensp;
+  <a href="https://donatex.gg/donate/username"><img src="./assets/donate.svg" width="286" align="middle" alt="Поддержать Ishak Games на DonateX"></a>
   <br>
-  <a href="https://github.com/Koffelov/chat-reader/releases/tag/v0.1.0-beta.1">Бета 0.1 · Файлы и SHA-256</a> ·
+  <a href="https://github.com/Koffelov/chat-reader/releases/tag/v0.1.0-beta.2">Бета 2 · Файлы и SHA-256</a> ·
   <a href="./LICENSE.md">Лицензия</a> ·
   <a href="./THIRD_PARTY.md">Компоненты и их исходники</a>
 </p>
 
 ## <img src="./assets/star.svg" width="21" alt=""> Попробуй без зрителей
 
-1. Распакуй весь [архив для Windows](https://github.com/Koffelov/chat-reader/releases/download/v0.1.0-beta.1/ChatReader-0.1.0-beta.1-win-x64.zip). Оставь папку `app` рядом с **Читаю чат.exe** и запусти программу. Откроется панель в браузере.
+1. Распакуй весь [архив для Windows](https://github.com/Koffelov/chat-reader/releases/download/v0.1.0-beta.2/ChatReader-0.1.0-beta.2-win-x64.zip). Оставь папку `app` рядом с **Читаю чат.exe** и запусти программу. Откроется панель в браузере.
 2. В **Тренировке** нажми паузу, выбери микрофон и нажми **Включить микрофон**. Прочитай, например, «Давай попробуем открыть вторую дверь». Ник и смайлики можно пропустить.
 3. Проверь плашку справа. Любую реплику можно вывести щелчком по ней. Чтобы быстро убрать плашку, нажми **Esc** в панели или кнопку **Скрыть**.
 
@@ -55,7 +56,7 @@ http://127.0.0.1:17863/overlay
 
 При подключении к Twitch программа запрашивает у IVR значки по имени канала и аватар по публичному логину автора показанной реплики. Для получения набора смайликов 7TV передаётся числовой идентификатор канала. Картинки загружаются с серверов Twitch и 7TV, в том числе в тренировке. Внешние сервисы видят IP-адрес. Голос им не передаётся.
 
-После принятия лицензии в `%LOCALAPPDATA%\KDRSH Games\ChatReader` остаётся локальная отметка о версии условий. Для работы программы не нужны пароль или ключ трансляции.
+После принятия лицензии в `%LOCALAPPDATA%\Ishak Games\ChatReader` остаётся локальная отметка о версии условий. Для работы программы не нужны пароль или ключ трансляции.
 </details>
 
 ## Использование и обратная связь
@@ -67,5 +68,5 @@ http://127.0.0.1:17863/overlay
 ---
 
 <div align="center">
-  <sub>Сделано для стримеров и их чатов · <a href="https://github.com/Koffelov">KDRSH Games</a></sub>
+  <sub>Сделано для стримеров и их чатов · <a href="https://github.com/Koffelov">Ishak Games</a></sub>
 </div>
